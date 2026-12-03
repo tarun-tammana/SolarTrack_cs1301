@@ -29,8 +29,8 @@ left, right = st.columns(2)
 with left:
     st.subheader("Solar Dashboard")
     st.write(
-        "Choose a city, a forecast length, and a "
-        "temperature unit. Look at live solar radiation, "
+        "Choose a city, a forecast, and a "
+        "unit like a tempature unit. Look at live solar radiation, "
         "temperature, cloud cover, and Python-calculated "
         "daily solar energy."
     )
@@ -38,13 +38,9 @@ with left:
 with right:
     st.subheader("Solar Chatbot")
     st.write(
-        "Ask an educational Gemini-powered assistant/chatbot "
+        "Ask an appropriate/educational Gemini-powered assistant/chatbot "
         "about solar panels, weather, photovoltaics, "
         "and renewable electricity."
     )
 
-st.info(
-    "Use the sidebar to open Solar Dashboard "
-    "or Solar Chatbot."
-)
 
